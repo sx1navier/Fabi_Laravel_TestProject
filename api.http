@@ -1,0 +1,35 @@
+### INDEX (GET all users)
+GET http://127.0.0.1:8000/api/users
+Accept: application/json
+
+
+### STORE (POST create user) - change email each time
+POST http://127.0.0.1:8000/api/users
+Accept: application/json
+Content-Type: application/json
+
+{
+  "name": "Jesse",
+  "email": "jesse001@email.com",
+  "password": "password123"
+}
+
+
+### SHOW (GET one user) - change id to existing
+GET http://127.0.0.1:8000/api/users/1
+Accept: application/json
+
+
+### UPDATE (PATCH) - change id to existing
+PATCH http://127.0.0.1:8000/api/users/1
+Accept: application/json
+Content-Type: application/json
+
+{
+  "name": "Jesse Updated"
+}
+
+
+### DESTROY (DELETE) - change id to existing
+DELETE http://127.0.0.1:8000/api/users/1
+Accept: application/json
